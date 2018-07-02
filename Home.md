@@ -1,1 +1,1 @@
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TzM8njyzK4g" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+[Видео демонстрация работы приложения](https://www.youtube.com/watch?v=TzM8njyzK4g&feature=youtu.be)
